@@ -1,5 +1,15 @@
 # Verification — 15 December 2026
 
+## Public deployment and repository
+
+- Live demo: https://crashlab-solana.vercel.app. Public source: https://github.com/domsjay/crashlab-solana (`main`). No account was required to fetch the production homepage or API.
+- The deployed server returned HTTP 200 for `/api/status`, `/agent.md`, all checked JavaScript/CSS assets, and real Daydreams/SOL histories with 721 observations each. The complete live $100-per-token rehearsal had 29 shared moves and a $41.0990034144 worst observed sample loss. Rounded $48.66 positions and $102.68 hypothetical cash produced a recomputed $19.9987750615 sample loss. See the 04:19 UTC dated public-only example.
+- Production rejected private fields with HTTP 400, an incorrect browser origin with 403, and shared pairing creation with 410. Hosted agent reads are stateless and cannot open the notebook.
+- All 40 tests passed locally and in Vercel. An initial build exposed ambient Vercel environment variables changing local-test mode; the app factory now takes an explicit hosting mode, and the Vercel entry explicitly enables it. Both local and hosted test cases remain enforced.
+- GitHub publication is complete. Automatic production updates are pending the official Vercel GitHub App's single-repository permission and an observed Git-triggered deployment. No contest submission has been performed.
+
+The following sections retain earlier development observations and limitations.
+
 ## Version 0.4.1 deployment preparation
 
 - 40 automated tests and all module syntax checks pass locally, including hosted HTTPS origin/host checks, rejection of private API fields, stateless public-agent reads and refusal to share local pairing state.

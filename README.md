@@ -2,6 +2,8 @@
 
 **Live demo:** [crashlab-solana.vercel.app](https://crashlab-solana.vercel.app). Version 0.4.1 runs on Vercel with HTTPS host/origin checks, security headers and stateless public agent reads. The homepage, API status and live Daydreams/SOL history requests were verified without a signed-in session. See [deployment setup](DEPLOYMENT.md).
 
+**Source:** [domsjay/crashlab-solana](https://github.com/domsjay/crashlab-solana). Development branch: `main`. The complete test suite runs before a Vercel build can publish.
+
 CrashLab helps a Solana trader understand a hypothetical dollar loss before committing money: **choose tokens → replay shared bad days → rehearse a smaller mix**. It uses real CoinGecko history and keeps entered dollar amounts in the browser. This is a public testing demo, not a submitted contest entry.
 
 **Contest category: Trading & Financial Markets.** The [official track](https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/) includes position sizing and management tools, risk dashboards and paper trading. CoinGecko data is the calculation input here, not a decorative price ticker. See [eligibility and sources](ELIGIBILITY-AND-DIRECTION.md). No claim of guaranteed eligibility, unique competition or winning odds is made.
