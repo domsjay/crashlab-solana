@@ -2,7 +2,7 @@
 
 **Live demo:** [crashlab-solana.vercel.app](https://crashlab-solana.vercel.app). Version 0.4.1 runs on Vercel with HTTPS host/origin checks, security headers and stateless public agent reads. The homepage, API status and live Daydreams/SOL history requests were verified without a signed-in session. See [deployment setup](DEPLOYMENT.md).
 
-**Source:** [domsjay/crashlab-solana](https://github.com/domsjay/crashlab-solana). Development branch: `main`. The complete test suite runs before a Vercel build can publish.
+**Source:** [domsjay/crashlab-solana](https://github.com/domsjay/crashlab-solana). Production branch: `main`. Pushes to `main` trigger Vercel builds and update the same live URL after the complete test suite passes. Local edits alone do not publish.
 
 CrashLab helps a Solana trader understand a hypothetical dollar loss before committing money: **choose tokens → replay shared bad days → rehearse a smaller mix**. It uses real CoinGecko history and keeps entered dollar amounts in the browser. This is a public testing demo, not a submitted contest entry.
 
@@ -61,11 +61,11 @@ Market/listing/history responses can cache for up to five minutes; most pool and
 
 ## Privacy and agents
 
-Dollar amounts, notes, conditions, budget and comparisons are computed in browser memory. Server endpoints reject private fields. Public token names, links and Contract Addresses are sent to the local server and named providers. Providers may retain logs. No third-party analytics, wallet connection, signing, remote fonts or automatic AI upload of private plans is used.
+Dollar amounts, notes, conditions, budget and comparisons are computed in browser memory. Server endpoints reject private fields. Public token names, links and Contract Addresses are sent to the CrashLab server and named providers. Hosting and data providers may retain request logs. No third-party analytics, wallet connection, signing, remote fonts or automatic AI upload of private plans is used.
 
 The optional notebook uses AES-256-GCM and PBKDF2-SHA256 with a random salt, 310,000 iterations and a random 96-bit IV. Encrypted backups can be restored into an empty notebook. Keep the passphrase separately; there is no cloud recovery. This protects stored notes, not an unlocked device or public token lookups. No privacy-network, post-quantum wallet or anonymous-trading claim is made.
 
-**Connect agent** provides `/agent.md`. A compatible local agent requests pairing, waits for owner approval, and receives an in-memory read-only public-market credential. It expires after one hour or server restart and can be revoked. It cannot access the notebook, execute trades or enforce limits. Hosted agents cannot reach localhost. An example deterministic client is in `scripts/local-agent.mjs`; it is not a language model.
+**Connect agent** provides `/agent.md`. On the public demo, a compatible hosted or local agent can request stateless public market reads; no private notebook or trading access is granted. In the localhost version, a compatible local agent requests pairing, waits for owner approval, and receives an in-memory read-only public-market credential. It expires after one hour or server restart and can be revoked. Hosted agents cannot reach localhost. An example deterministic local client is in `scripts/local-agent.mjs`; it is not a language model.
 
 Claude Fable 5.2 was used through the documented **Ace AI Chat MCP** for this build’s `public/sizing.mjs` helper. Its returned code was reviewed and tested. The earlier, larger diagnostics generation timed out; no code contribution is claimed for that failed request. Job state and responses are retained in the workspace `work/` folder, outside the shareable app. No paid AI inference is required for end users; their amounts are not sent to Fable.
 
