@@ -1,0 +1,1433 @@
+{
+  "version": "0.2.0",
+  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "fetchedAt": "2026-12-15T00:18:43.077Z",
+  "token": {
+    "name": "Bonk",
+    "symbol": "BONK",
+    "price": 0.0000018,
+    "marketCap": 158093943,
+    "fdv": 158093943,
+    "marketCapSource": "CoinGecko",
+    "priceSource": "CoinGecko",
+    "updatedAt": "2026-12-15T00:16:43.000Z",
+    "change24h": -4.16529
+  },
+  "identity": {
+    "matched": true,
+    "coingeckoId": "bonk"
+  },
+  "pool": {
+    "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+    "dex": "orca",
+    "name": "Bonk / SOL",
+    "price": 0.000001792064613,
+    "liquidityUsd": 173485.0063,
+    "volume24h": 113069.132831306,
+    "change24h": -4.29,
+    "marketCap": 157691387.229819,
+    "fdv": 157691387.229819,
+    "createdAt": "2026-05-01T00:00:04Z",
+    "provider": "GeckoTerminal",
+    "isBase": true,
+    "buys24h": 3559,
+    "sells24h": 4100
+  },
+  "pools": [
+    {
+      "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "dex": "orca",
+      "name": "Bonk / SOL",
+      "price": 0.000001792064613,
+      "liquidityUsd": 173485.0063,
+      "volume24h": 113069.132831306,
+      "change24h": -4.29,
+      "marketCap": 157691387.229819,
+      "fdv": 157691387.229819,
+      "createdAt": "2026-05-01T00:00:04Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 3559,
+      "sells24h": 4100
+    },
+    {
+      "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "dex": "meteora",
+      "name": "Bonk / USDC",
+      "price": 0.000001794789387,
+      "liquidityUsd": 142219.002,
+      "volume24h": 73992.0124068646,
+      "change24h": -4.71,
+      "marketCap": 157931151.682971,
+      "fdv": 157931151.682971,
+      "createdAt": "2026-05-01T01:08:20Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 225,
+      "sells24h": 263
+    },
+    {
+      "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+      "dex": "orca",
+      "name": "Bonk / SOL",
+      "price": 0.000001792405103,
+      "liquidityUsd": 75346.77,
+      "volume24h": 83.9487888435,
+      "change24h": -4.94,
+      "marketCap": 157721348.393077,
+      "fdv": 157721348.393077,
+      "createdAt": "2023-07-05T14:39:01Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 3,
+      "sells24h": 24
+    },
+    {
+      "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+      "dex": "zerofi",
+      "name": "Bonk / USDC",
+      "price": 0.000001797181316,
+      "liquidityUsd": 55762.6117,
+      "volume24h": 47763.0793961803,
+      "change24h": -4.01,
+      "marketCap": 158141627.68893,
+      "fdv": 158141627.68893,
+      "createdAt": "2026-06-16T19:28:58Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 1290,
+      "sells24h": 945
+    },
+    {
+      "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+      "dex": "orca",
+      "name": "Bonk / SOL",
+      "price": 0.000001792129209,
+      "liquidityUsd": 43342.4198,
+      "volume24h": 2600.0174705643,
+      "change24h": -4.94,
+      "marketCap": 157697071.306596,
+      "fdv": 157697071.306596,
+      "createdAt": "2023-07-05T14:33:04Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 166,
+      "sells24h": 211
+    },
+    {
+      "address": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+      "dex": "orca",
+      "name": "Bonk / USDC",
+      "price": 0.000001796741105,
+      "liquidityUsd": 29185.0726,
+      "volume24h": 802.3495078541,
+      "change24h": -3.93,
+      "marketCap": 158102891.650754,
+      "fdv": 158102891.650754,
+      "createdAt": "2023-07-05T14:33:05Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 191,
+      "sells24h": 211
+    },
+    {
+      "address": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+      "dex": "raydium",
+      "name": "Bonk / USDC",
+      "price": 0.000001796340284,
+      "liquidityUsd": 18574.4091,
+      "volume24h": 945.2067375634,
+      "change24h": -3.94,
+      "marketCap": 158067621.706209,
+      "fdv": 158067621.706209,
+      "createdAt": "2023-01-05T08:16:55Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 244,
+      "sells24h": 281
+    },
+    {
+      "address": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+      "dex": "raydium-clmm",
+      "name": "Bonk / SOL 0.25%",
+      "price": 0.000001791410339,
+      "liquidityUsd": 18268.473,
+      "volume24h": 5261.8530960349,
+      "change24h": -4.35,
+      "marketCap": 157633814.877829,
+      "fdv": 157633814.877829,
+      "createdAt": "2024-02-08T02:04:35Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 195,
+      "sells24h": 203
+    },
+    {
+      "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+      "dex": "meteora",
+      "name": "Bonk / SOL",
+      "price": 0.00000179165215,
+      "liquidityUsd": 15948.6887,
+      "volume24h": 1468.006396773,
+      "change24h": -4.93,
+      "marketCap": 157655092.85618,
+      "fdv": 157655092.85618,
+      "createdAt": "2024-03-19T03:11:43Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 15,
+      "sells24h": 15
+    },
+    {
+      "address": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+      "dex": "meteora",
+      "name": "Bonk / SOL",
+      "price": 0.000001800373586,
+      "liquidityUsd": 11753.2424,
+      "volume24h": 320.0314847158,
+      "change24h": -4.29,
+      "marketCap": 158422529.103455,
+      "fdv": 158422529.103455,
+      "createdAt": "2024-03-20T03:23:17Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 118,
+      "sells24h": 132
+    },
+    {
+      "address": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+      "dex": "raydium",
+      "name": "Bonk / SOL",
+      "price": 0.000001791772898,
+      "liquidityUsd": 10141.1752,
+      "volume24h": 276.9964590833,
+      "change24h": -4.96,
+      "marketCap": 157665717.98626,
+      "fdv": 157665717.98626,
+      "createdAt": "2023-01-05T08:27:43Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 115,
+      "sells24h": 162
+    },
+    {
+      "address": "FLjduG53HF2T9WuJLsZuwJKAVm8Gs91h3NqkGb1dy6gi",
+      "dex": "raydium",
+      "name": "Bonnie / Bonk",
+      "price": 0.000001797897035618174,
+      "liquidityUsd": 7655.5317,
+      "volume24h": 111.2457395707,
+      "change24h": null,
+      "marketCap": null,
+      "fdv": null,
+      "createdAt": "2026-10-20T14:45:03Z",
+      "provider": "GeckoTerminal",
+      "isBase": false,
+      "buys24h": 59,
+      "sells24h": 91
+    },
+    {
+      "address": "N4xy6PT672fPyA969nQy7jTQ17AsMZ1jrbgm8ZvRKYK",
+      "dex": "meteora",
+      "name": "Bonk / USDC",
+      "price": 0.000001800257969,
+      "liquidityUsd": 5850.1201,
+      "volume24h": 313.5307037693,
+      "change24h": -4.1,
+      "marketCap": 158412355.471888,
+      "fdv": 158412355.471888,
+      "createdAt": "2024-03-20T03:23:17Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 173,
+      "sells24h": 174
+    },
+    {
+      "address": "BrMYU1XWCqMAtBURD8yp3d9gni3uHxomoj5JG9LWr7Mj",
+      "dex": "meteora",
+      "name": "Bonk / JUP",
+      "price": 0.000001855,
+      "liquidityUsd": 4811.24,
+      "volume24h": 20.56,
+      "change24h": 0.16,
+      "marketCap": 163288523,
+      "fdv": 164899883,
+      "createdAt": "2024-01-31T15:02:13.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 3,
+      "sells24h": 0
+    },
+    {
+      "address": "7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+      "dex": "meteora",
+      "name": "Bonk / SOL",
+      "price": 0.000001801219627,
+      "liquidityUsd": 4761.1881,
+      "volume24h": 1086.316282617,
+      "change24h": -4.41,
+      "marketCap": 158496975.84939,
+      "fdv": 158496975.84939,
+      "createdAt": "2024-03-19T03:11:43Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 60,
+      "sells24h": 66
+    },
+    {
+      "address": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+      "dex": "meteora",
+      "name": "Bonk / SOL",
+      "price": 0.000001794381227,
+      "liquidityUsd": 3612.3682,
+      "volume24h": 1209.5763043824,
+      "change24h": -4.63,
+      "marketCap": 157895235.948602,
+      "fdv": 157895235.948602,
+      "createdAt": "2024-05-10T09:34:00Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 779,
+      "sells24h": 724
+    },
+    {
+      "address": "ALYy1HRt3fsn1S9McLWsXCoq6Ke7bwMiwZ6QYr6HvsYS",
+      "dex": "raydium",
+      "name": "Bonk / SOL",
+      "price": 0.000001813,
+      "liquidityUsd": 2635.59,
+      "volume24h": 1.65,
+      "change24h": -4.34,
+      "marketCap": 159556364,
+      "fdv": 161130894,
+      "createdAt": "2024-08-15T12:48:48.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 0,
+      "sells24h": 12
+    },
+    {
+      "address": "2x7oG5kWDQFLLSdUN8V8a4c79w3ChffmKaoP3HLXnyz1",
+      "dex": "orca",
+      "name": "Bonk / PUMP",
+      "price": 0.000001839,
+      "liquidityUsd": 2390.16,
+      "volume24h": 36.84,
+      "change24h": -1.48,
+      "marketCap": 161877747,
+      "fdv": 163475185,
+      "createdAt": "2026-11-03T13:21:53.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 38,
+      "sells24h": 39
+    },
+    {
+      "address": "DM5B1dyY4zSRX6kYc3S6ZUxGzBcwi8MrxsiLm93v28d6",
+      "dex": "letsbonk-fun",
+      "name": "VONBONK / Bonk",
+      "price": 0.00000185842601144801,
+      "liquidityUsd": 2116.8036,
+      "volume24h": 841.4415197395,
+      "change24h": null,
+      "marketCap": null,
+      "fdv": null,
+      "createdAt": "2026-12-14T17:00:05Z",
+      "provider": "GeckoTerminal",
+      "isBase": false,
+      "buys24h": 2,
+      "sells24h": 2
+    },
+    {
+      "address": "B6B1Tsmm9ZYrezkmXmcSnUKbP3H54cvLuUm84oThnTaJ",
+      "dex": "letsbonk-fun",
+      "name": "FUEL / Bonk",
+      "price": 0.0000018715778534537918,
+      "liquidityUsd": 1893.3707,
+      "volume24h": 851.0402347293,
+      "change24h": null,
+      "marketCap": null,
+      "fdv": null,
+      "createdAt": "2026-12-14T00:01:26Z",
+      "provider": "GeckoTerminal",
+      "isBase": false,
+      "buys24h": 2,
+      "sells24h": 2
+    },
+    {
+      "address": "5P6n5omLbLbP4kaPGL8etqQAHEx2UCkaUyvjLDnwV4EY",
+      "dex": "orca",
+      "name": "Bonk / USDC",
+      "price": 0.000001773,
+      "liquidityUsd": 1834.98,
+      "volume24h": 28.71,
+      "change24h": -3.81,
+      "marketCap": 156024865,
+      "fdv": 157564545,
+      "createdAt": "2022-12-20T21:03:51.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 4,
+      "sells24h": 57
+    },
+    {
+      "address": "3UwfrdLTpAjxTRni1boc5HUWe6hzc4HgE5yLdvEp2Noc",
+      "dex": "raydium",
+      "name": "Bonk / USDC",
+      "price": 0.000001793,
+      "liquidityUsd": 1810.14,
+      "volume24h": 340.92,
+      "change24h": -4.25,
+      "marketCap": 157838480,
+      "fdv": 159396057,
+      "createdAt": "2026-04-01T09:46:49.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 272,
+      "sells24h": 322
+    },
+    {
+      "address": "4HSnr3qemRt1NUwrby2j7r915Pw4FNDuohuBCW1TyhSJ",
+      "dex": "letsbonk-fun",
+      "name": "HEIST / Bonk",
+      "price": 0.0000018409610427721878,
+      "liquidityUsd": 1658.1955,
+      "volume24h": 868.1083888325,
+      "change24h": null,
+      "marketCap": null,
+      "fdv": null,
+      "createdAt": "2026-12-14T21:32:38Z",
+      "provider": "GeckoTerminal",
+      "isBase": false,
+      "buys24h": 5,
+      "sells24h": 5
+    },
+    {
+      "address": "FbqEs9jSGnyYMAqxs4525FuQz4zKdttC9AMSd58k1Rwv",
+      "dex": "letsbonk-fun",
+      "name": "VVB / Bonk",
+      "price": 0.0000018507284747870351,
+      "liquidityUsd": 1554.3211,
+      "volume24h": 1695.0799344254,
+      "change24h": null,
+      "marketCap": null,
+      "fdv": null,
+      "createdAt": "2026-12-14T17:00:04Z",
+      "provider": "GeckoTerminal",
+      "isBase": false,
+      "buys24h": 2,
+      "sells24h": 2
+    },
+    {
+      "address": "A6MnZk6gHGutjV8PnpkZMTDAyQ38rAFstZsYMbL5dDY8",
+      "dex": "letsbonk-fun",
+      "name": "Victor / Bonk",
+      "price": 0.0000018551972917981827,
+      "liquidityUsd": 1552.3409,
+      "volume24h": 1273.9082403289,
+      "change24h": null,
+      "marketCap": null,
+      "fdv": null,
+      "createdAt": "2026-12-14T17:00:10Z",
+      "provider": "GeckoTerminal",
+      "isBase": false,
+      "buys24h": 6,
+      "sells24h": 9
+    },
+    {
+      "address": "56Ekyu6uBpTna3LR2qkjHjNbDNkCLWK2Lt3uWh7J2R8Z",
+      "dex": "orca",
+      "name": "Bonk / $WIF",
+      "price": 0.000001803,
+      "liquidityUsd": 1460.5,
+      "volume24h": 258.59,
+      "change24h": -3.46,
+      "marketCap": 158673743,
+      "fdv": 160239563,
+      "createdAt": "2024-06-23T18:55:57.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 201,
+      "sells24h": 137
+    },
+    {
+      "address": "5nSqrR3atFk3ehv52FJaYfuJw1dD736zjUsD6j5YLux7",
+      "dex": "orca",
+      "name": "Bonk / PENGU",
+      "price": 0.000001789,
+      "liquidityUsd": 772.82,
+      "volume24h": 5.05,
+      "change24h": -5.14,
+      "marketCap": 157453067,
+      "fdv": 159006841,
+      "createdAt": "2026-11-04T00:37:27.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 20,
+      "sells24h": 0
+    },
+    {
+      "address": "Cjt89pQUyusubaLKR2jhnVV3S2XVUP5DFVqmHKgA63db",
+      "dex": "meteora",
+      "name": "Bonk / WEN",
+      "price": 0.000001885,
+      "liquidityUsd": 737.43,
+      "volume24h": 18.34,
+      "change24h": 4.55,
+      "marketCap": 165937585,
+      "fdv": 165937583,
+      "createdAt": "2024-01-30T05:00:49.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 1,
+      "sells24h": 20
+    },
+    {
+      "address": "CVW96A5BGmdhmdQSU2tTwciJwyTJVJ1HxaKuAEAXXDVb",
+      "dex": "raydium",
+      "name": "Bonk / USDC",
+      "price": 0.00000179,
+      "liquidityUsd": 734.13,
+      "volume24h": 24.96,
+      "change24h": -4.95,
+      "marketCap": 157551844,
+      "fdv": 159106594,
+      "createdAt": "2024-08-15T05:57:28.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 4,
+      "sells24h": 49
+    },
+    {
+      "address": "9GEwNPueWLTBYbQYZ6nETgnzjCnChtjpSt1YPNBaGSbW",
+      "dex": "raydium",
+      "name": "Bonk / RAY",
+      "price": 0.000001796,
+      "liquidityUsd": 630.23,
+      "volume24h": 20.69,
+      "change24h": -4.47,
+      "marketCap": 158061969,
+      "fdv": 159621752,
+      "createdAt": "2023-01-05T18:31:53.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 52,
+      "sells24h": 70
+    },
+    {
+      "address": "CATwaLAaExjs1Rk8vjB1UoNwUC42rQsvWCN1A6BmDqxS",
+      "dex": "orca",
+      "name": "Bonk / JTO",
+      "price": 0.000001878,
+      "liquidityUsd": 474.38,
+      "volume24h": 9.77,
+      "change24h": -0.35,
+      "marketCap": 165338281,
+      "fdv": 166969868,
+      "createdAt": "2023-12-07T17:00:11.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 0,
+      "sells24h": 25
+    },
+    {
+      "address": "Ckgsi4DDinsvnUdYzQNnLPtnR9t7LEtGcJZA7jWfvwAv",
+      "dex": "orca",
+      "name": "Bonk / PYTH",
+      "price": 0.000001788,
+      "liquidityUsd": 254.08,
+      "volume24h": 1.79,
+      "change24h": -5.21,
+      "marketCap": 157384436,
+      "fdv": 158937533,
+      "createdAt": "2023-11-20T15:53:26.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 22,
+      "sells24h": 25
+    },
+    {
+      "address": "5r2SKyVDAmaj8HJak4qRS2oLCn2caf3jmrJi8ikRKj6s",
+      "dex": "orca",
+      "name": "Bonk / SOL",
+      "price": 0.0000018,
+      "liquidityUsd": 149.2,
+      "volume24h": 0.05,
+      "change24h": -4.16,
+      "marketCap": 158462370,
+      "fdv": 160026104,
+      "createdAt": "2024-02-05T07:44:05.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 50,
+      "sells24h": 34
+    },
+    {
+      "address": "FtoBfFFsjbZZB94Bp6Tn72RKa26sXWSvXEzuBtsgMAuy",
+      "dex": "meteora",
+      "name": "Bonk / VLT",
+      "price": 0.000001871,
+      "liquidityUsd": 91.52,
+      "volume24h": 3.69,
+      "change24h": -5.17,
+      "marketCap": 164646868,
+      "fdv": 164646866,
+      "createdAt": "2026-12-11T09:00:40.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 0,
+      "sells24h": 27
+    },
+    {
+      "address": "5hinZuqbN8Va93CMWSHZJBAUKdgN99FXAD2g3spnHy7N",
+      "dex": "raydium",
+      "name": "Bonk / SOL",
+      "price": 0.000001819,
+      "liquidityUsd": 65.59,
+      "volume24h": 0.92,
+      "change24h": -4.15,
+      "marketCap": 160104524,
+      "fdv": 161684464,
+      "createdAt": "2025-05-11T09:06:19.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 27,
+      "sells24h": 44
+    },
+    {
+      "address": "DYRLvDmLKpzysqEPBfFoaGKyunPmaQvDzE2rs6R7iZXM",
+      "dex": "meteora",
+      "name": "Bonk / SOL",
+      "price": 0.0000018,
+      "liquidityUsd": 54.72,
+      "volume24h": 0.71,
+      "change24h": -4.23,
+      "marketCap": 158448212,
+      "fdv": 158448211,
+      "createdAt": "2024-12-19T00:47:39.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 24,
+      "sells24h": 18
+    },
+    {
+      "address": "DTPk5qoWmAsDnoRtRejaj7p5ZHUf7JP4JdvXNwTbdP2B",
+      "dex": "raydium",
+      "name": "Bonk / SOL",
+      "price": 0.000002327,
+      "liquidityUsd": 50.34,
+      "volume24h": 0.31,
+      "change24h": -3.57,
+      "marketCap": 204767515,
+      "fdv": 206788197,
+      "createdAt": "2025-08-11T17:08:42.000Z",
+      "provider": "DexScreener",
+      "token": {
+        "name": "Bonk",
+        "symbol": "Bonk"
+      },
+      "buys24h": 26,
+      "sells24h": 28
+    }
+  ],
+  "crossCheck": {
+    "price": 0.000001794,
+    "poolAddress": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+    "provider": "DexScreener",
+    "samePool": true
+  },
+  "history": [
+    [
+      1796691600000,
+      0.000001924264131793283
+    ],
+    [
+      1796695200000,
+      0.0000019309030067003282
+    ],
+    [
+      1796698800000,
+      0.000001933543719946049
+    ],
+    [
+      1796702400000,
+      0.0000019348159836168007
+    ],
+    [
+      1796706000000,
+      0.000001931911600439483
+    ],
+    [
+      1796709600000,
+      0.0000019438409841867233
+    ],
+    [
+      1796713200000,
+      0.000001941399456378844
+    ],
+    [
+      1796716800000,
+      0.0000019316377773613976
+    ],
+    [
+      1796720400000,
+      0.00000194307532702549
+    ],
+    [
+      1796724000000,
+      0.0000019409444621228444
+    ],
+    [
+      1796727600000,
+      0.000001936656366398536
+    ],
+    [
+      1796731200000,
+      0.0000019273883580516642
+    ],
+    [
+      1796734800000,
+      0.0000019261741356586873
+    ],
+    [
+      1796738400000,
+      0.0000019225475235222737
+    ],
+    [
+      1796742000000,
+      0.0000019069207171152903
+    ],
+    [
+      1796745600000,
+      0.000001905961873785108
+    ],
+    [
+      1796749200000,
+      0.0000019045001813049478
+    ],
+    [
+      1796752800000,
+      0.000001908411623169098
+    ],
+    [
+      1796756400000,
+      0.0000019055191035085308
+    ],
+    [
+      1796760000000,
+      0.0000018993931364454079
+    ],
+    [
+      1796763600000,
+      0.0000018992884106739734
+    ],
+    [
+      1796767200000,
+      0.0000019035153119714191
+    ],
+    [
+      1796770800000,
+      0.000001891859411923807
+    ],
+    [
+      1796774400000,
+      0.0000018893486154988811
+    ],
+    [
+      1796778000000,
+      0.0000018848314439604182
+    ],
+    [
+      1796781600000,
+      0.0000018861158392807376
+    ],
+    [
+      1796785200000,
+      0.0000018756845145974153
+    ],
+    [
+      1796788800000,
+      0.0000018757706609066772
+    ],
+    [
+      1796792400000,
+      0.0000018860328533909536
+    ],
+    [
+      1796796000000,
+      0.0000018833217743966238
+    ],
+    [
+      1796799600000,
+      0.0000018827243419543733
+    ],
+    [
+      1796803200000,
+      0.000001895654123297246
+    ],
+    [
+      1796806800000,
+      0.0000018887970554580727
+    ],
+    [
+      1796810400000,
+      0.0000018767127048663937
+    ],
+    [
+      1796814000000,
+      0.0000018914369216046255
+    ],
+    [
+      1796817600000,
+      0.0000018851232842532482
+    ],
+    [
+      1796821200000,
+      0.0000019092893427570846
+    ],
+    [
+      1796824800000,
+      0.000001911015019069339
+    ],
+    [
+      1796828400000,
+      0.000001952601973825842
+    ],
+    [
+      1796832000000,
+      0.0000019578091576302897
+    ],
+    [
+      1796835600000,
+      0.0000019386447570522043
+    ],
+    [
+      1796839200000,
+      0.0000019119075745783033
+    ],
+    [
+      1796842800000,
+      0.0000019125687557381354
+    ],
+    [
+      1796846400000,
+      0.0000019048109459199
+    ],
+    [
+      1796850000000,
+      0.0000018953041732551823
+    ],
+    [
+      1796853600000,
+      0.0000019058488107929053
+    ],
+    [
+      1796857200000,
+      0.000001900739119098051
+    ],
+    [
+      1796860800000,
+      0.0000019086824794788973
+    ],
+    [
+      1796864400000,
+      0.0000018955342785969807
+    ],
+    [
+      1796868000000,
+      0.0000018628348724072073
+    ],
+    [
+      1796871600000,
+      0.000001885839357355527
+    ],
+    [
+      1796875200000,
+      0.0000018955991381727758
+    ],
+    [
+      1796878800000,
+      0.0000019023356607984306
+    ],
+    [
+      1796882400000,
+      0.0000018934939763968607
+    ],
+    [
+      1796886000000,
+      0.000001911306345890798
+    ],
+    [
+      1796889600000,
+      0.0000019157295444812906
+    ],
+    [
+      1796893200000,
+      0.000001893277326865516
+    ],
+    [
+      1796896800000,
+      0.0000018785340538187925
+    ],
+    [
+      1796900400000,
+      0.0000018785347857340182
+    ],
+    [
+      1796904000000,
+      0.0000018929926783872025
+    ],
+    [
+      1796907600000,
+      0.0000018813171850822135
+    ],
+    [
+      1796911200000,
+      0.0000018923011718064374
+    ],
+    [
+      1796914800000,
+      0.000001889011450769265
+    ],
+    [
+      1796918400000,
+      0.0000018689601462123436
+    ],
+    [
+      1796922000000,
+      0.0000018755948222711282
+    ],
+    [
+      1796925600000,
+      0.0000018682574171281997
+    ],
+    [
+      1796929200000,
+      0.0000018667913534393413
+    ],
+    [
+      1796932800000,
+      0.0000018754122187565378
+    ],
+    [
+      1796936400000,
+      0.000001855718767489218
+    ],
+    [
+      1796940000000,
+      0.000001868187693608702
+    ],
+    [
+      1796943600000,
+      0.0000018549432355089963
+    ],
+    [
+      1796947200000,
+      0.0000018676403493333996
+    ],
+    [
+      1796950800000,
+      0.0000018742634693926586
+    ],
+    [
+      1796954400000,
+      0.0000018633292366792893
+    ],
+    [
+      1796958000000,
+      0.0000018523544269711374
+    ],
+    [
+      1796961600000,
+      0.000001866740883111905
+    ],
+    [
+      1796965200000,
+      0.0000018632069869565574
+    ],
+    [
+      1796968800000,
+      0.0000018590229080881518
+    ],
+    [
+      1796972400000,
+      0.0000018550472044233947
+    ],
+    [
+      1796976000000,
+      0.0000018322002581454113
+    ],
+    [
+      1796979600000,
+      0.0000018357310841913472
+    ],
+    [
+      1796983200000,
+      0.0000018430476320522418
+    ],
+    [
+      1796986800000,
+      0.0000018614714037421883
+    ],
+    [
+      1796990400000,
+      0.0000018646025648933204
+    ],
+    [
+      1796994000000,
+      0.000001867981609709562
+    ],
+    [
+      1796997600000,
+      0.0000018579306621727256
+    ],
+    [
+      1797001200000,
+      0.0000018230924242120088
+    ],
+    [
+      1797004800000,
+      0.0000018528953420518714
+    ],
+    [
+      1797008400000,
+      0.0000018483826615782686
+    ],
+    [
+      1797012000000,
+      0.0000018875186064584795
+    ],
+    [
+      1797015600000,
+      0.0000018784967171591341
+    ],
+    [
+      1797019200000,
+      0.0000018730347539017645
+    ],
+    [
+      1797022800000,
+      0.0000018615321616563779
+    ],
+    [
+      1797026400000,
+      0.0000018771879141799161
+    ],
+    [
+      1797030000000,
+      0.0000018828314145454344
+    ],
+    [
+      1797033600000,
+      0.000001895927747259601
+    ],
+    [
+      1797037200000,
+      0.0000018974649285488391
+    ],
+    [
+      1797040800000,
+      0.0000018981274801118598
+    ],
+    [
+      1797044400000,
+      0.000001911045052803241
+    ],
+    [
+      1797048000000,
+      0.000001926578995843634
+    ],
+    [
+      1797051600000,
+      0.000001916593971983321
+    ],
+    [
+      1797055200000,
+      0.000001915073883995801
+    ],
+    [
+      1797058800000,
+      0.000001912372966950394
+    ],
+    [
+      1797062400000,
+      0.0000018996875690997944
+    ],
+    [
+      1797066000000,
+      0.0000018905342031070178
+    ],
+    [
+      1797069600000,
+      0.0000018832903012271072
+    ],
+    [
+      1797073200000,
+      0.0000018886224459629503
+    ],
+    [
+      1797076800000,
+      0.0000018885887350979942
+    ],
+    [
+      1797080400000,
+      0.0000018885637985800526
+    ],
+    [
+      1797084000000,
+      0.0000018865312614434527
+    ],
+    [
+      1797087600000,
+      0.0000018918696287277256
+    ],
+    [
+      1797091200000,
+      0.0000018916382446338553
+    ],
+    [
+      1797094800000,
+      0.0000018982195870364784
+    ],
+    [
+      1797098400000,
+      0.000001892905303177652
+    ],
+    [
+      1797102000000,
+      0.0000018889754765693468
+    ],
+    [
+      1797105600000,
+      0.0000018911572527260999
+    ],
+    [
+      1797109200000,
+      0.0000018852944432030243
+    ],
+    [
+      1797112800000,
+      0.0000018916871131069692
+    ],
+    [
+      1797116400000,
+      0.000001888870780319275
+    ],
+    [
+      1797120000000,
+      0.0000018880246685788707
+    ],
+    [
+      1797123600000,
+      0.0000018897268975254526
+    ],
+    [
+      1797127200000,
+      0.0000018892008159573577
+    ],
+    [
+      1797130800000,
+      0.0000018907276501026018
+    ],
+    [
+      1797134400000,
+      0.0000018808037327407138
+    ],
+    [
+      1797138000000,
+      0.000001889368522295286
+    ],
+    [
+      1797141600000,
+      0.000001901788774425332
+    ],
+    [
+      1797145200000,
+      0.0000018998752885781025
+    ],
+    [
+      1797148800000,
+      0.0000019016288020955974
+    ],
+    [
+      1797152400000,
+      0.000001900798518513943
+    ],
+    [
+      1797156000000,
+      0.000001899090237917092
+    ],
+    [
+      1797159600000,
+      0.0000018889575242014887
+    ],
+    [
+      1797163200000,
+      0.000001880543284222098
+    ],
+    [
+      1797166800000,
+      0.0000018814636916828625
+    ],
+    [
+      1797170400000,
+      0.000001888929434150531
+    ],
+    [
+      1797174000000,
+      0.0000018983691576966996
+    ],
+    [
+      1797177600000,
+      0.000001883176370917726
+    ],
+    [
+      1797181200000,
+      0.0000018703313730894677
+    ],
+    [
+      1797184800000,
+      0.0000018873868230549353
+    ],
+    [
+      1797188400000,
+      0.0000018890654309831412
+    ],
+    [
+      1797192000000,
+      0.0000018877447188198315
+    ],
+    [
+      1797195600000,
+      0.0000018908134872803324
+    ],
+    [
+      1797199200000,
+      0.000001888806244869411
+    ],
+    [
+      1797202800000,
+      0.0000018687048836892583
+    ],
+    [
+      1797206400000,
+      0.0000018681174967456021
+    ],
+    [
+      1797210000000,
+      0.0000018836327623544243
+    ],
+    [
+      1797213600000,
+      0.0000018860726312949792
+    ],
+    [
+      1797217200000,
+      0.0000018930123858152737
+    ],
+    [
+      1797220800000,
+      0.0000018995059373064667
+    ],
+    [
+      1797224400000,
+      0.000001902791071621058
+    ],
+    [
+      1797228000000,
+      0.000001898974873124039
+    ],
+    [
+      1797231600000,
+      0.0000019009583222798196
+    ],
+    [
+      1797235200000,
+      0.0000018908706747883125
+    ],
+    [
+      1797238800000,
+      0.0000018693160177916762
+    ],
+    [
+      1797242400000,
+      0.0000018800193145122211
+    ],
+    [
+      1797246000000,
+      0.0000018729165917563848
+    ],
+    [
+      1797249600000,
+      0.0000018656171297520278
+    ],
+    [
+      1797253200000,
+      0.0000018767538672189845
+    ],
+    [
+      1797256800000,
+      0.0000018765959400533544
+    ],
+    [
+      1797260400000,
+      0.0000018811582626050404
+    ],
+    [
+      1797264000000,
+      0.000001874298195892195
+    ],
+    [
+      1797267600000,
+      0.0000018537822619066497
+    ],
+    [
+      1797271200000,
+      0.0000018441645437795275
+    ],
+    [
+      1797274800000,
+      0.0000018524753390827524
+    ],
+    [
+      1797278400000,
+      0.0000018529113368542066
+    ],
+    [
+      1797282000000,
+      0.0000018291417299624658
+    ],
+    [
+      1797285600000,
+      0.000001828276600055848
+    ],
+    [
+      1797289200000,
+      0.0000017839594405951715
+    ],
+    [
+      1797292800000,
+      0.0000017932403881090407
+    ],
+    [
+      1797293670000,
+      0.0000017930584983472137
+    ]
+  ],
+  "historyLabel": "CoinGecko · up to 7 days",
+  "benchmark": {
+    "tokenPct": -6.81848355837692,
+    "solPct": -5.380190236251625,
+    "vsSolPct": -1.5200763198705447,
+    "from": 1796691600000,
+    "to": 1797293670000,
+    "note": "Historical price comparison over overlapping observations; excludes fees, slippage and execution."
+  },
+  "sources": [
+    {
+      "provider": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:18:43.071Z",
+      "cached": false
+    },
+    {
+      "provider": "GeckoTerminal",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:18:43.031Z",
+      "cached": false
+    },
+    {
+      "provider": "GeckoTerminal",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:18:43.032Z",
+      "cached": false
+    },
+    {
+      "provider": "DexScreener",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:18:43.034Z",
+      "cached": false
+    },
+    {
+      "provider": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=7",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:16:01.678Z",
+      "cached": true,
+      "cacheAgeSeconds": 161
+    },
+    {
+      "provider": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=7",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:16:02.320Z",
+      "cached": true,
+      "cacheAgeSeconds": 161
+    }
+  ],
+  "limits": [
+    "Market-data check only. No contract audit, holder analysis, sell simulation or trade execution.",
+    "Provider fetch time does not establish when the underlying pool last updated.",
+    "Pool liquidity is not locked liquidity or a quoted exit amount.",
+    "Your amount, conditions and notes are evaluated only in your browser."
+  ],
+  "id": "9cd8ddc12dae29bef179"
+}

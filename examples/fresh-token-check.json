@@ -1,0 +1,142 @@
+{
+  "version": "0.2.0",
+  "address": "5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump",
+  "fetchedAt": "2026-12-15T00:11:12.473Z",
+  "token": {
+    "name": "PINO",
+    "symbol": "PINO",
+    "price": 0.000002852310001,
+    "marketCap": null,
+    "fdv": 2812.4175480602,
+    "marketCapSource": null,
+    "priceSource": "GeckoTerminal",
+    "updatedAt": null,
+    "change24h": -84.6
+  },
+  "identity": {
+    "matched": false,
+    "coingeckoId": null
+  },
+  "pool": {
+    "address": "8kR5sZ3Kw3jeV9yMtH8BwS1GKjnETwKSqNa7CgSNbVoh",
+    "dex": "pumpswap",
+    "name": "PINO / SOL",
+    "price": 0.000002846648735,
+    "liquidityUsd": 2389.374,
+    "volume24h": 23176.3051427388,
+    "change24h": -84.6,
+    "marketCap": null,
+    "fdv": 2806.8354608856,
+    "createdAt": "2026-12-15T00:04:19Z",
+    "provider": "GeckoTerminal",
+    "isBase": true,
+    "buys24h": 677,
+    "sells24h": 652
+  },
+  "pools": [
+    {
+      "address": "8kR5sZ3Kw3jeV9yMtH8BwS1GKjnETwKSqNa7CgSNbVoh",
+      "dex": "pumpswap",
+      "name": "PINO / SOL",
+      "price": 0.000002846648735,
+      "liquidityUsd": 2389.374,
+      "volume24h": 23176.3051427388,
+      "change24h": -84.6,
+      "marketCap": null,
+      "fdv": 2806.8354608856,
+      "createdAt": "2026-12-15T00:04:19Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 677,
+      "sells24h": 652
+    },
+    {
+      "address": "Fk5rCZqxeTf6Moi9hxVkVEQBj8ovScKJdFWajmKgYbd",
+      "dex": "pump-fun",
+      "name": "PINO / SOL",
+      "price": 0.00001999019158,
+      "liquidityUsd": null,
+      "volume24h": 33466.7238674774,
+      "change24h": 1029.4,
+      "marketCap": null,
+      "fdv": 19710.6084452115,
+      "createdAt": "2026-12-15T00:00:12Z",
+      "provider": "GeckoTerminal",
+      "isBase": true,
+      "buys24h": 790,
+      "sells24h": 464
+    }
+  ],
+  "crossCheck": {
+    "price": 0.000002827,
+    "poolAddress": "8kR5sZ3Kw3jeV9yMtH8BwS1GKjnETwKSqNa7CgSNbVoh",
+    "provider": "DexScreener",
+    "samePool": true
+  },
+  "history": [
+    [
+      1797292800000,
+      0.0000028601130060786617
+    ]
+  ],
+  "historyLabel": "GeckoTerminal · hourly pool closes",
+  "benchmark": null,
+  "sources": [
+    {
+      "provider": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/solana/contract/5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump",
+      "status": "unavailable",
+      "httpStatus": 404,
+      "fetchedAt": "2026-12-15T00:11:12.051Z",
+      "error": "Not listed by this source."
+    },
+    {
+      "provider": "GeckoTerminal",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:11:12.162Z",
+      "cached": false
+    },
+    {
+      "provider": "GeckoTerminal",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump/pools",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:11:12.157Z",
+      "cached": false
+    },
+    {
+      "provider": "DexScreener",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:11:12.035Z",
+      "cached": false
+    },
+    {
+      "provider": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=7",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:08:55.306Z",
+      "cached": true,
+      "cacheAgeSeconds": 137
+    },
+    {
+      "provider": "GeckoTerminal",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8kR5sZ3Kw3jeV9yMtH8BwS1GKjnETwKSqNa7CgSNbVoh/ohlcv/hour?aggregate=1&limit=168&currency=usd&token=base",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:11:12.473Z",
+      "cached": false
+    }
+  ],
+  "limits": [
+    "Market-data check only. No contract audit, holder analysis, sell simulation or trade execution.",
+    "Provider fetch time does not establish when the underlying pool last updated.",
+    "Pool liquidity is not locked liquidity or a quoted exit amount.",
+    "Your amount, conditions and notes are evaluated only in your browser."
+  ],
+  "id": "54ed476ca1348623abee"
+}

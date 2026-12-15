@@ -1,0 +1,123 @@
+{
+  "fetchedAt": "2026-12-15T00:11:11.707Z",
+  "references": [
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "address": null,
+      "price": 55.89,
+      "marketCap": 33201021666,
+      "change24h": -2.77598,
+      "updatedAt": "2026-12-15T00:10:56.000Z",
+      "provider": "CoinGecko",
+      "reference": true
+    },
+    {
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "price": 0.188082,
+      "marketCap": 624645191,
+      "change24h": -6.35649,
+      "updatedAt": "2026-12-15T00:10:56.000Z",
+      "provider": "CoinGecko",
+      "reference": false
+    },
+    {
+      "name": "Bonk",
+      "symbol": "BONK",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "price": 0.0000018,
+      "marketCap": 157815527,
+      "change24h": -4.12982,
+      "updatedAt": "2026-12-15T00:10:56.000Z",
+      "provider": "CoinGecko",
+      "reference": false
+    }
+  ],
+  "fresh": [
+    {
+      "address": "5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump",
+      "name": "PINO",
+      "symbol": "PINO",
+      "price": 0.000002827,
+      "marketCap": 2823,
+      "fdv": 2823,
+      "liquidityUsd": 2376.51,
+      "change24h": -87.64,
+      "provider": "DexScreener"
+    },
+    {
+      "address": "DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump",
+      "name": "Pulse LP",
+      "symbol": "PULSE",
+      "price": 0.000004532,
+      "marketCap": 4532.3,
+      "fdv": 4532.3,
+      "liquidityUsd": null,
+      "change24h": 186,
+      "provider": "DexScreener"
+    },
+    {
+      "address": "JAze8yvGsiYRtw3QfjQfwrzgozr81B2rJ56gVHwcpump",
+      "name": "Avengers Coin",
+      "symbol": "AVENGERSCOIN",
+      "price": 0.00001343,
+      "marketCap": 13439,
+      "fdv": 13439,
+      "liquidityUsd": 6329.1,
+      "change24h": -43.99,
+      "provider": "DexScreener"
+    },
+    {
+      "address": "7MvjjJRL5GyLMJorYhEvyjXxbXcRzEXtpn9QL7gspump",
+      "name": "views",
+      "symbol": "VIEWS",
+      "price": 0.0000169,
+      "marketCap": 16890,
+      "fdv": 16890,
+      "liquidityUsd": 7243.29,
+      "change24h": -26.42,
+      "provider": "DexScreener"
+    },
+    {
+      "address": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "name": "Butthole Intelligence",
+      "symbol": "BI",
+      "price": 0.0002085,
+      "marketCap": 208490,
+      "fdv": 208490,
+      "liquidityUsd": 38941.4,
+      "change24h": 355,
+      "provider": "DexScreener"
+    }
+  ],
+  "sources": [
+    {
+      "provider": "DexScreener",
+      "url": "https://api.dexscreener.com/token-profiles/latest/v1",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:09:46.451Z",
+      "cached": true,
+      "cacheAgeSeconds": 85
+    },
+    {
+      "provider": "DexScreener",
+      "url": "https://api.dexscreener.com/tokens/v1/solana/5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump,2DYNHMtaH1P3E2gq7LiRne1NN9Q1P5LDL38z1Wc9uYQ7,DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump,JAze8yvGsiYRtw3QfjQfwrzgozr81B2rJ56gVHwcpump,7MvjjJRL5GyLMJorYhEvyjXxbXcRzEXtpn9QL7gspump,DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:11:11.455Z",
+      "cached": false
+    },
+    {
+      "provider": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=solana,bonk,jupiter-exchange-solana&sparkline=false",
+      "status": "ok",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-15T00:11:11.707Z",
+      "cached": false
+    }
+  ],
+  "notice": "Latest DexScreener profiles may be paid/promotional. This is discovery, not a ranking, recommendation or safety check."
+}
