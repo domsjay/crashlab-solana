@@ -4,9 +4,23 @@
 
 **Source:** [domsjay/crashlab-solana](https://github.com/domsjay/crashlab-solana). Production branch: `main`. Pushes to `main` trigger Vercel builds and update the same live URL after the complete test suite passes. Local edits alone do not publish.
 
-CrashLab helps a Solana trader understand a hypothetical dollar loss before committing money: **choose tokens → replay shared bad days → rehearse a smaller mix**. It uses real CoinGecko history and keeps entered dollar amounts in the browser. This is a public testing demo, not a submitted contest entry.
+CrashLab helps a Solana trader understand a hypothetical dollar loss before committing money: **choose tokens → replay shared bad days → rehearse a smaller mix**. It uses real CoinGecko history and keeps entered dollar amounts in the browser. This is a public testing demo.
 
 **Contest category: Trading & Financial Markets.** The [official track](https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/) includes position sizing and management tools, risk dashboards and paper trading. CoinGecko data is the calculation input here, not a decorative price ticker. See [eligibility and sources](ELIGIBILITY-AND-DIRECTION.md). No claim of guaranteed eligibility, unique competition or winning odds is made.
+
+## Screenshots
+
+### Choose a token mix
+
+![CrashLab token mix with SOL, BONK and JUP](docs/screenshots/crashlab-01-token-mix-20261216.png)
+
+Enter the dollar amounts you want to test, or start with an example. This screen shows a hypothetical $300 mix split across SOL, BONK and JUP, with prices, market caps and available history from CoinGecko. These are sample amounts, not the user's holdings.
+
+### Read the loss and try a smaller mix
+
+![CrashLab historical loss review and smaller-mix controls](docs/screenshots/crashlab-02-loss-review-20261216.png)
+
+In this saved example, the worst shared day in the available history would reduce the $300 mix by $54.27. The controls let you reduce each amount and compare the result across the same observed days. This is a historical scenario, not a forecast or a limit on future losses; no trade is placed.
 
 ## Run
 
@@ -78,4 +92,4 @@ npm run check
 
 See [verification](VERIFICATION.md), [demo script](DEMO.md), [submission checklist](SUBMISSION.md), and dated public-only examples in `examples/`. Examples are records of specific live checks, not current quotes or a replacement for live API responses.
 
-Local mode binds to `127.0.0.1` and retains owner-approved pairing. The Vercel adapter accepts configured HTTPS hosts and uses stateless public-market agent reads instead of sharing local owner state across visitors. Private notebook contents remain in each browser. Request limits and caches are best effort per running instance; use distributed controls before significant traffic or paid API usage. No contest submission has been performed.
+Local mode binds to `127.0.0.1` and retains owner-approved pairing. The Vercel adapter accepts configured HTTPS hosts and uses stateless public-market agent reads instead of sharing local owner state across visitors. Private notebook contents remain in each browser. Request limits and caches are best effort per running instance; use distributed controls before significant traffic or paid API usage. The contest form is submitted separately from this repository.
