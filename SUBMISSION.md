@@ -1,21 +1,27 @@
-# Submission preparation
+# Long Tail submission reference
 
-**Chosen track:** [Trading & Financial Markets](https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/).
+[Live CrashLab](https://crashlab-solana.vercel.app) · [Public source](https://github.com/domsjay/crashlab-solana) · [Demo video](https://youtu.be/ApLGBBRMAoE) · [Two app screenshots](README.md#screenshots)
 
-**Project description:** CrashLab helps Solana traders see how a hypothetical mix would react if observed shared daily price moves repeated, then rehearse smaller positions. CoinGecko identity, price, market cap and historical charts drive the workflow. Private dollar amounts are calculated in the browser. DexScreener and explicitly labelled pool feeds extend long-tail coverage, with data gaps exposed instead of fabricated verdicts.
+## Category and project scope
 
-**Completed locally:** runnable source, no dependency installation, setup and environment template, CoinGecko/Solana integration explanation, methodology and privacy boundaries, regression tests, local live demo, verification notes and a three-minute recording outline.
+Trading & Financial Markets. The owner reported submitting CrashLab in this track. This document does not independently verify the form's status or organizer acceptance.
 
-**Published for testing:** [live Vercel demo](https://crashlab-solana.vercel.app) and [public source repository](https://github.com/domsjay/crashlab-solana). These publications do not submit an entry to the contest.
+CrashLab applies observed same-day price moves to a user-chosen Solana token mix and lets the user rehearse smaller amounts. The separate AgentBench project evaluates an agent's decisions through historical replay. The detailed contest rule is “One project, one track”; each project should have only one track entry.
 
-**Still required before entering:**
+## Required materials
 
-- Choose the source license and add 2–4 clear screenshots/GIFs to the public repository.
-- A public-link demo video no longer than three minutes.
-- Entry through the official form under this one track, with eligibility checked by the entrants.
+- Working public app and public GitHub repository.
+- Demo video up to three minutes, viewable by anyone with its link.
+- README setup steps, `.env.example` without real keys, CoinGecko-use and Solana-use sections.
+- Two to four screenshots or GIFs, plus CoinGecko data attribution.
+- Work built during the hackathon; an existing project must identify its separate new feature.
 
-The complimentary Analyst-key registration cutoff and entry deadline are separate. The inspected official listing set entry deadline at **15 December 2026, 23:59 UTC / 16 December, 00:59 Lagos**. Check the live form before submitting; the organizer determines eligibility. No entry has been sent.
+The app, source, supplied demo link and two screenshots are linked above. These links do not establish video-duration compliance or organizer acceptance. The organizer determines eligibility under the [official Trading rules](https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/).
 
-The owner authorized the Vercel demo and GitHub source publication. Video publication and contest submission remain separate actions. Do not upload `.env`, model credentials, pairing tokens, private notes, actual holdings, or the workspace `work/` folder.
+## Dates and evidence
 
-Position against existing products honestly: portfolio stress and token-risk tools exist. The differentiation is this particular consumer workflow with private local amounts, visible coverage and an immediate sizing rehearsal. Uniqueness, willingness to pay and winning probability remain unvalidated.
+The inspected deadline was 15 December 2026 at 23:59:59 UTC (16 December at 00:59:59 in Lagos). The complimentary Analyst-key form closed separately. The screenshot and README documentation updates were published after the entry deadline; they are not represented as pre-deadline artifacts. Whether later documentation is considered is the organizer's decision.
+
+See the [recorded public-data example](examples/daydreams-live-2026-12-15T04-19-35-301Z.json) and dated [verification notes](VERIFICATION.md). Sample losses are hypothetical, exclude trading costs and do not limit future losses. Market demand, willingness to pay and winning probability have not been established.
+
+Never publish `.env`, keys, pairing tokens, private notes or actual holdings. The optional encrypted notebook protects saved notes locally; it is not a privacy-network or post-quantum product claim.
